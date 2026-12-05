@@ -1,0 +1,585 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/TiketBubbleSort.gd" id="1_bsort"]
+
+[node name="TiketBubbleSort" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bsort")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0431373, 0.0666667, 0.12549, 1)
+
+[node name="MainMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 44
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 44
+
+[node name="RootVBox" type="VBoxContainer" parent="MainMargin"]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="TopBar" type="PanelContainer" parent="MainMargin/RootVBox"]
+layout_mode = 2
+
+[node name="TopBarMargin" type="MarginContainer" parent="MainMargin/RootVBox/TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 20
+
+[node name="TopBarHBox" type="HBoxContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="HeaderVBox" type="VBoxContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="StageBadge" type="PanelContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/HeaderVBox"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="StageBadgeLabel" type="Label" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/HeaderVBox/StageBadge"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "TAHAP 1 / 2  •  MATERI SINGKAT"
+
+[node name="TicketTitle" type="Label" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/HeaderVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 30
+text = "Tiket #02: Urutkan Sinyal WiFi (Bubble Sort)"
+
+[node name="BackButton" type="Button" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "Kembali ke Meja Kerja"
+
+[node name="SopStage" type="PanelContainer" parent="MainMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SopMargin" type="MarginContainer" parent="MainMargin/RootVBox/SopStage"]
+layout_mode = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 36
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 36
+
+[node name="SopVBox" type="VBoxContainer" parent="MainMargin/RootVBox/SopStage/SopMargin"]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="SopHeader" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 32
+text = "Materi Singkat: Algoritma Bubble Sort"
+
+[node name="SopSubtitle" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.796078, 0.835294, 0.882353, 1)
+theme_override_font_sizes/font_size = 20
+text = "Pahami cara mengurutkan data dari kecil ke besar dengan membandingkan dua bar yang bersebelahan sebelum mulai bermain."
+autowrap_mode = 3
+
+[node name="SopCardsRow" type="HBoxContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="SopCard1" type="PanelContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow"]
+custom_minimum_size = Vector2(0, 260)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CardMargin" type="MarginContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard1"]
+layout_mode = 2
+theme_override_constants/margin_left = 26
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 26
+theme_override_constants/margin_bottom = 24
+
+[node name="CardVBox" type="VBoxContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard1/CardMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard1/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.203922, 0.827451, 0.6, 1)
+theme_override_font_sizes/font_size = 22
+text = "1. Urut dari Kecil ke Besar"
+autowrap_mode = 3
+
+[node name="Body" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard1/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.796078, 0.835294, 0.882353, 1)
+theme_override_constants/line_spacing = 8
+theme_override_font_sizes/font_size = 18
+text = "Bubble Sort mengurutkan angka dari yang paling kecil di kiri ke paling besar di kanan (Ascending). Angka besar perlahan bergeser ke kanan seperti gelembung."
+autowrap_mode = 3
+
+[node name="SopCard2" type="PanelContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow"]
+custom_minimum_size = Vector2(0, 260)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CardMargin" type="MarginContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard2"]
+layout_mode = 2
+theme_override_constants/margin_left = 26
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 26
+theme_override_constants/margin_bottom = 24
+
+[node name="CardVBox" type="VBoxContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard2/CardMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard2/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.219608, 0.741176, 0.972549, 1)
+theme_override_font_sizes/font_size = 22
+text = "2. Bandingkan 2 Bar Bersebelahan"
+autowrap_mode = 3
+
+[node name="Body" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard2/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.796078, 0.835294, 0.882353, 1)
+theme_override_constants/line_spacing = 8
+theme_override_font_sizes/font_size = 18
+text = "Di setiap putaran, kamu cukup membandingkan 2 bar yang sedang disorot kuning (sebelah kiri dan sebelah kanan) secara berurutan dari kiri ke kanan."
+autowrap_mode = 3
+
+[node name="SopCard3" type="PanelContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow"]
+custom_minimum_size = Vector2(0, 260)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CardMargin" type="MarginContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard3"]
+layout_mode = 2
+theme_override_constants/margin_left = 26
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 26
+theme_override_constants/margin_bottom = 24
+
+[node name="CardVBox" type="VBoxContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard3/CardMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard3/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.984314, 0.74902, 0.141176, 1)
+theme_override_font_sizes/font_size = 22
+text = "3. Kapan Tukar & Kapan Selesai?"
+autowrap_mode = 3
+
+[node name="Body" type="Label" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopCardsRow/SopCard3/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.796078, 0.835294, 0.882353, 1)
+theme_override_constants/line_spacing = 8
+theme_override_font_sizes/font_size = 18
+text = "Kalau sinyal kiri LEBIH BESAR dari kanan, pilih 'Tukar Posisi'. Kalau kiri sudah lebih kecil atau sama, pilih 'Biarkan Tetap'. Game selesai jika semua bar sudah urut."
+autowrap_mode = 3
+
+[node name="SopFooter" type="HBoxContainer" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox"]
+layout_mode = 2
+alignment = 2
+
+[node name="StartTicketBtn" type="Button" parent="MainMargin/RootVBox/SopStage/SopMargin/SopVBox/SopFooter"]
+custom_minimum_size = Vector2(220, 54)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+text = "Kerjakan Tiket"
+
+[node name="GameStage" type="VBoxContainer" parent="MainMargin/RootVBox"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="MissionTabs" type="HBoxContainer" parent="MainMargin/RootVBox/GameStage"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Mission1TabBtn" type="Button" parent="MainMargin/RootVBox/GameStage/MissionTabs"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "Misi 1: Urut Naik"
+
+[node name="Mission2TabBtn" type="Button" parent="MainMargin/RootVBox/GameStage/MissionTabs"]
+layout_mode = 2
+mouse_default_cursor_shape = 8
+disabled = true
+theme_override_font_sizes/font_size = 16
+text = "[Terkunci] Misi 2"
+
+[node name="Mission3TabBtn" type="Button" parent="MainMargin/RootVBox/GameStage/MissionTabs"]
+layout_mode = 2
+mouse_default_cursor_shape = 8
+disabled = true
+theme_override_font_sizes/font_size = 16
+text = "[Terkunci] Misi 3"
+
+[node name="Mission4TabBtn" type="Button" parent="MainMargin/RootVBox/GameStage/MissionTabs"]
+layout_mode = 2
+mouse_default_cursor_shape = 8
+disabled = true
+theme_override_font_sizes/font_size = 16
+text = "[Terkunci] Misi 4"
+
+[node name="Mission5TabBtn" type="Button" parent="MainMargin/RootVBox/GameStage/MissionTabs"]
+layout_mode = 2
+mouse_default_cursor_shape = 8
+disabled = true
+theme_override_font_sizes/font_size = 16
+text = "[Terkunci] Misi 5"
+
+[node name="MissionProgressLabel" type="Label" parent="MainMargin/RootVBox/GameStage/MissionTabs"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Progres: 0 / 5 Misi"
+horizontal_alignment = 2
+
+[node name="Mission1Panel" type="PanelContainer" parent="MainMargin/RootVBox/GameStage"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GameMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="GameVBox" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="StatusHeader" type="HBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="RoundLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/StatusHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.203922, 0.827451, 0.6, 1)
+theme_override_font_sizes/font_size = 20
+text = "Misi 1: Urut Naik (Kecil -> Besar)"
+
+[node name="PassLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/StatusHeader"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 20
+text = "Putaran ke-1  •  Bandingkan Slot 1 (Kiri) & Slot 2 (Kanan)"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/StatusHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.984314, 0.74902, 0.141176, 1)
+theme_override_font_sizes/font_size = 20
+text = "Langkah: 0"
+
+[node name="BarsPanel" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BarsMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="BarsStage" type="Control" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin"]
+layout_mode = 2
+
+[node name="RouterBar0" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage"]
+layout_mode = 0
+offset_right = 148.0
+offset_bottom = 260.0
+
+[node name="BarMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar0"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="BarVBox" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar0/BarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ValueLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar0/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "45%"
+horizontal_alignment = 1
+
+[node name="BarTrack" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar0/BarMargin/BarVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 2
+
+[node name="BarFill" type="ColorRect" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar0/BarMargin/BarVBox/BarTrack"]
+custom_minimum_size = Vector2(54, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="RouterLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar0/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Slot 1"
+horizontal_alignment = 1
+
+[node name="RouterBar1" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage"]
+layout_mode = 0
+offset_left = 176.0
+offset_right = 324.0
+offset_bottom = 260.0
+
+[node name="BarMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar1"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="BarVBox" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar1/BarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ValueLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar1/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "20%"
+horizontal_alignment = 1
+
+[node name="BarTrack" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar1/BarMargin/BarVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 2
+
+[node name="BarFill" type="ColorRect" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar1/BarMargin/BarVBox/BarTrack"]
+custom_minimum_size = Vector2(54, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="RouterLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar1/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Slot 2"
+horizontal_alignment = 1
+
+[node name="RouterBar2" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage"]
+layout_mode = 0
+offset_left = 352.0
+offset_right = 500.0
+offset_bottom = 260.0
+
+[node name="BarMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar2"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="BarVBox" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar2/BarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ValueLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar2/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "85%"
+horizontal_alignment = 1
+
+[node name="BarTrack" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar2/BarMargin/BarVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 2
+
+[node name="BarFill" type="ColorRect" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar2/BarMargin/BarVBox/BarTrack"]
+custom_minimum_size = Vector2(54, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="RouterLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar2/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Slot 3"
+horizontal_alignment = 1
+
+[node name="RouterBar3" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage"]
+layout_mode = 0
+offset_left = 528.0
+offset_right = 676.0
+offset_bottom = 260.0
+
+[node name="BarMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar3"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="BarVBox" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar3/BarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ValueLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar3/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "60%"
+horizontal_alignment = 1
+
+[node name="BarTrack" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar3/BarMargin/BarVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 2
+
+[node name="BarFill" type="ColorRect" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar3/BarMargin/BarVBox/BarTrack"]
+custom_minimum_size = Vector2(54, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="RouterLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar3/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Slot 4"
+horizontal_alignment = 1
+
+[node name="RouterBar4" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage"]
+layout_mode = 0
+offset_left = 704.0
+offset_right = 852.0
+offset_bottom = 260.0
+
+[node name="BarMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar4"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="BarVBox" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar4/BarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ValueLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar4/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "30%"
+horizontal_alignment = 1
+
+[node name="BarTrack" type="VBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar4/BarMargin/BarVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 2
+
+[node name="BarFill" type="ColorRect" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar4/BarMargin/BarVBox/BarTrack"]
+custom_minimum_size = Vector2(54, 55)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="RouterLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/BarsPanel/BarsMargin/BarsStage/RouterBar4/BarMargin/BarVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Slot 5"
+horizontal_alignment = 1
+
+[node name="FeedbackPanel" type="PanelContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox"]
+layout_mode = 2
+
+[node name="FeedbackMargin" type="MarginContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/FeedbackPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 14
+
+[node name="FeedbackLabel" type="Label" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/FeedbackPanel/FeedbackMargin"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "Feedback Bubble Sort"
+autowrap_mode = 3
+
+[node name="ControlsRow" type="HBoxContainer" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="UndoBtn" type="Button" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/ControlsRow"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+theme_override_font_sizes/font_size = 18
+text = "Undo"
+
+[node name="RestartRoundBtn" type="Button" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/ControlsRow"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 18
+text = "Ulangi Misi 1"
+
+[node name="KeepBtn" type="Button" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/ControlsRow"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 18
+text = "Biarkan Tetap"
+
+[node name="SwapBtn" type="Button" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/ControlsRow"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 18
+text = "Tukar Posisi"
+
+[node name="NextRoundBtn" type="Button" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/ControlsRow"]
+visible = false
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 18
+text = "Lanjut ke Misi 2 ->"
+
+[node name="FinishBackBtn" type="Button" parent="MainMargin/RootVBox/GameStage/Mission1Panel/GameMargin/GameVBox/ControlsRow"]
+visible = false
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 18
+text = "Kembali ke Meja Kerja"

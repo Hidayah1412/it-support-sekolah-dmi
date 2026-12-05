@@ -1,0 +1,458 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/MainMenu.gd" id="1_mainmenu"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mainmenu")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0431373, 0.0666667, 0.12549, 1)
+
+[node name="MainMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 44
+
+[node name="RootVBox" type="VBoxContainer" parent="MainMargin"]
+layout_mode = 2
+theme_override_constants/separation = 26
+
+[node name="TopBar" type="PanelContainer" parent="MainMargin/RootVBox"]
+layout_mode = 2
+
+[node name="TopBarMargin" type="MarginContainer" parent="MainMargin/RootVBox/TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="TopBarHBox" type="HBoxContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TitleVBox" type="VBoxContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="StatusRow" type="HBoxContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/TitleVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StatusPill" type="PanelContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/TitleVBox/StatusRow"]
+layout_mode = 2
+
+[node name="StatusPillLabel" type="Label" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/TitleVBox/StatusRow/StatusPill"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "  ● MEJA KERJA IT SUPPORT SEKOLAH  •  LAB KOMPUTER SMK  "
+
+[node name="GameTitle" type="Label" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/TitleVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "IT Support Sekolah: Misi Magang Hari Pertama"
+
+[node name="GameSubtitle" type="Label" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/TitleVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Pilih tiket pekerjaan aktif di bawah ini untuk menyelesaikan misi harian teknisi magang."
+
+[node name="ActionButtons" type="HBoxContainer" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 14
+
+[node name="MusicToggleButton" type="Button" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/ActionButtons"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "Musik: ON"
+
+[node name="SopButton" type="Button" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/ActionButtons"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "Buku Saku SOP"
+
+[node name="QuitButton" type="Button" parent="MainMargin/RootVBox/TopBar/TopBarMargin/TopBarHBox/ActionButtons"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "Keluar"
+
+[node name="SummaryRow" type="HBoxContainer" parent="MainMargin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="SummaryCard1" type="PanelContainer" parent="MainMargin/RootVBox/SummaryRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Margin" type="MarginContainer" parent="MainMargin/RootVBox/SummaryRow/SummaryCard1"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="VBox" type="VBoxContainer" parent="MainMargin/RootVBox/SummaryRow/SummaryCard1/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Label" type="Label" parent="MainMargin/RootVBox/SummaryRow/SummaryCard1/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 13
+text = "MODUL AKTIF"
+
+[node name="Value" type="Label" parent="MainMargin/RootVBox/SummaryRow/SummaryCard1/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.219608, 0.741176, 0.972549, 1)
+theme_override_font_sizes/font_size = 20
+text = "2 Modul (Sequential & Bubble Sort)"
+
+[node name="SummaryCard2" type="PanelContainer" parent="MainMargin/RootVBox/SummaryRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Margin" type="MarginContainer" parent="MainMargin/RootVBox/SummaryRow/SummaryCard2"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="VBox" type="VBoxContainer" parent="MainMargin/RootVBox/SummaryRow/SummaryCard2/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Label" type="Label" parent="MainMargin/RootVBox/SummaryRow/SummaryCard2/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 13
+text = "TOTAL TANTANGAN"
+
+[node name="Value" type="Label" parent="MainMargin/RootVBox/SummaryRow/SummaryCard2/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.203922, 0.827451, 0.6, 1)
+theme_override_font_sizes/font_size = 20
+text = "10 Misi Interaktif (5 Misi / Modul)"
+
+[node name="SummaryCard3" type="PanelContainer" parent="MainMargin/RootVBox/SummaryRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Margin" type="MarginContainer" parent="MainMargin/RootVBox/SummaryRow/SummaryCard3"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="VBox" type="VBoxContainer" parent="MainMargin/RootVBox/SummaryRow/SummaryCard3/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Label" type="Label" parent="MainMargin/RootVBox/SummaryRow/SummaryCard3/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 13
+text = "ALUR BELAJAR"
+
+[node name="Value" type="Label" parent="MainMargin/RootVBox/SummaryRow/SummaryCard3/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.984314, 0.74902, 0.141176, 1)
+theme_override_font_sizes/font_size = 20
+text = "Materi Singkat -> Praktik Bertahap"
+
+[node name="TicketsSection" type="VBoxContainer" parent="MainMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="SectionHeader" type="Label" parent="MainMargin/RootVBox/TicketsSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "ANTREAN TIKET PEKERJAAN HARI INI (2 TIKET AKTIF)"
+
+[node name="TicketsRow" type="HBoxContainer" parent="MainMargin/RootVBox/TicketsSection"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="TicketCard1" type="PanelContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CardMargin" type="MarginContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 26
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 26
+
+[node name="CardVBox" type="VBoxContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="BadgePanel" type="PanelContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="BadgeLabel" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox/BadgePanel"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "  PRIORITAS: TINGGI • SEQUENTIAL  "
+
+[node name="CardTitle" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Tiket #01: Tukar PC & Urutkan Langkah (Sequential)"
+autowrap_mode = 3
+
+[node name="CardDesc" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Deskripsi tiket"
+autowrap_mode = 3
+
+[node name="PointsPanel" type="PanelContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox"]
+layout_mode = 2
+
+[node name="PointsLabel" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox/PointsPanel"]
+layout_mode = 2
+theme_override_constants/line_spacing = 10
+theme_override_font_sizes/font_size = 18
+text = "Poin materi"
+autowrap_mode = 3
+
+[node name="StartButton" type="Button" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard1/CardMargin/CardVBox"]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "Kerjakan Tiket #01"
+
+[node name="TicketCard2" type="PanelContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CardMargin" type="MarginContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 26
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 26
+
+[node name="CardVBox" type="VBoxContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="BadgePanel" type="PanelContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="BadgeLabel" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox/BadgePanel"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "  PRIORITAS: SEDANG • BUBBLE SORT  "
+
+[node name="CardTitle" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Tiket #02: Urutkan Sinyal WiFi (Bubble Sort)"
+autowrap_mode = 3
+
+[node name="CardDesc" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Deskripsi tiket"
+autowrap_mode = 3
+
+[node name="PointsPanel" type="PanelContainer" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox"]
+layout_mode = 2
+
+[node name="PointsLabel" type="Label" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox/PointsPanel"]
+layout_mode = 2
+theme_override_constants/line_spacing = 10
+theme_override_font_sizes/font_size = 18
+text = "Poin materi"
+autowrap_mode = 3
+
+[node name="StartButton" type="Button" parent="MainMargin/RootVBox/TicketsSection/TicketsRow/TicketCard2/CardMargin/CardVBox"]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "Kerjakan Tiket #02"
+
+[node name="FooterBar" type="PanelContainer" parent="MainMargin/RootVBox"]
+layout_mode = 2
+
+[node name="FooterMargin" type="MarginContainer" parent="MainMargin/RootVBox/FooterBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 14
+
+[node name="FooterHBox" type="HBoxContainer" parent="MainMargin/RootVBox/FooterBar/FooterMargin"]
+layout_mode = 2
+
+[node name="FooterStatus" type="Label" parent="MainMargin/RootVBox/FooterBar/FooterMargin/FooterHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = "Siap bertugas! Pilih salah satu tiket pekerjaan di meja kerja."
+
+[node name="FooterShift" type="Label" parent="MainMargin/RootVBox/FooterBar/FooterMargin/FooterHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+text = "Teknisi Magang SMK  •  Resolusi 1920x1080 (GL Compatibility)"
+
+[node name="SopModalOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.04, 0.08, 0.8)
+
+[node name="CenterContainer" type="CenterContainer" parent="SopModalOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SopModalPanel" type="PanelContainer" parent="SopModalOverlay/CenterContainer"]
+custom_minimum_size = Vector2(1040, 620)
+layout_mode = 2
+
+[node name="ModalMargin" type="MarginContainer" parent="SopModalOverlay/CenterContainer/SopModalPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 28
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 28
+
+[node name="ModalVBox" type="VBoxContainer" parent="SopModalOverlay/CenterContainer/SopModalPanel/ModalMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="ModalHeader" type="HBoxContainer" parent="SopModalOverlay/CenterContainer/SopModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+
+[node name="ModalTitle" type="Label" parent="SopModalOverlay/CenterContainer/SopModalPanel/ModalMargin/ModalVBox/ModalHeader"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.219608, 0.741176, 0.972549, 1)
+theme_override_font_sizes/font_size = 26
+text = "Buku Saku SOP Materi IT Support Sekolah"
+
+[node name="CloseSopButton" type="Button" parent="SopModalOverlay/CenterContainer/SopModalPanel/ModalMargin/ModalVBox/ModalHeader"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "Tutup"
+
+[node name="SopScroll" type="ScrollContainer" parent="SopModalOverlay/CenterContainer/SopModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SopText" type="Label" parent="SopModalOverlay/CenterContainer/SopModalPanel/ModalMargin/ModalVBox/SopScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.796078, 0.835294, 0.882353, 1)
+theme_override_constants/line_spacing = 8
+theme_override_font_sizes/font_size = 18
+text = "1. ALGORITMA SEQUENTIAL (BERURUTAN)
+• Inti Materi: Semua langkah dikerjakan berurutan satu per satu dari awal sampai akhir tanpa ada yang dilewati.
+• Hal Penting: Langkah berikutnya bergantung pada langkah sebelumnya. Jika urutannya terbalik, hasilnya bisa salah atau data tertimpa (Logical Error).
+• Simbol Flowchart Dasar: Oval/Kapsul (Mulai & Selesai), Jajar Genjang (Input & Output), Persegi Panjang (Proses/Tindakan).
+
+2. ALGORITMA BUBBLE SORT (MENGURUTKAN DATA)
+• Inti Materi: Mengurutkan data dari nilai terkecil ke terbesar (Ascending). Angka yang lebih besar akan pelan-pelan bergeser ke kanan seperti gelembung.
+• Cara Kerja: Bandingkan 2 data yang bersebelahan (kiri dan kanan). Jika kiri lebih besar dari kanan, tukar posisinya. Jika sudah lebih kecil atau sama, biarkan tetap.
+• Kapan Berhenti: Jika dalam 1 putaran penuh sudah tidak ada lagi data yang perlu ditukar."
+autowrap_mode = 3
+
+[node name="InfoModalOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.04, 0.08, 0.8)
+
+[node name="CenterContainer" type="CenterContainer" parent="InfoModalOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="InfoModalPanel" type="PanelContainer" parent="InfoModalOverlay/CenterContainer"]
+custom_minimum_size = Vector2(720, 280)
+layout_mode = 2
+
+[node name="InfoMargin" type="MarginContainer" parent="InfoModalOverlay/CenterContainer/InfoModalPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 24
+
+[node name="InfoVBox" type="VBoxContainer" parent="InfoModalOverlay/CenterContainer/InfoModalPanel/InfoMargin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="InfoTitle" type="Label" parent="InfoModalOverlay/CenterContainer/InfoModalPanel/InfoMargin/InfoVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.219608, 0.741176, 0.972549, 1)
+theme_override_font_sizes/font_size = 24
+text = "Informasi Tiket"
+autowrap_mode = 3
+
+[node name="InfoBody" type="Label" parent="InfoModalOverlay/CenterContainer/InfoModalPanel/InfoMargin/InfoVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.796078, 0.835294, 0.882353, 1)
+theme_override_font_sizes/font_size = 17
+text = "Detail informasi"
+autowrap_mode = 3
+
+[node name="CloseInfoButton" type="Button" parent="InfoModalOverlay/CenterContainer/InfoModalPanel/InfoMargin/InfoVBox"]
+layout_mode = 2
+size_flags_horizontal = 8
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "Mengerti"
